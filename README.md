@@ -4,9 +4,10 @@
 
 つぎの原則に沿って、Claude が文章を書いたり直したりします。
 
-- Technical Writing の原則：Google が公開している、技術文書の書き方の講座の原則です。英語向けの原則を、日本語に合わせました。
-- 日本語の原則：Technical Writing の講座にない、日本語のための原則です。たとえば、主語と述語を近づけます。
-- 漢字をひらく：漢字で書ける語を、ひらがなで書くことです。たとえば「出来る」を「できる」、「〜する事」を「〜すること」と書きます。
+| 原則 | 参考にした資料 |
+|---|---|
+| Technical Writing の原則 | Google Technical Writing Courses |
+| 日本語向けの原則 | 文化審議会 公用文作成の考え方 |
 
 ## プラグインを入れる
 
@@ -63,6 +64,9 @@ readable-japanese/
 
 ## 出典
 
-つぎの講座をもとに、Technical Writing の原則を日本語に合わせて書き直しています。
+原則は、つぎの資料を参考にしています。
 
 - Google「Technical Writing One」「Technical Writing Two」 https://developers.google.com/tech-writing （CC BY 4.0）
+- 文化審議会「公用文作成の考え方」（令和4年1月7日） https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf
+
+Technical Writing の原則は、英語の講座をもとに、日本語に合わせて書き直しています。

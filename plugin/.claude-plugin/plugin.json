@@ -1,5 +1,5 @@
 {
   "name": "readable-japanese",
-  "description": "日本語の文章を、Technical Writing の原則と「漢字をひらく」に沿って読みやすく書き、読みやすく直すスキル",
+  "description": "Technical Writing の原則と日本語向けの原則に沿って、日本語の文章を読みやすく書いたり直したりするプラグイン",
   "version": "0.1.0"
 }
