@@ -6,8 +6,8 @@
 
 | 原則 | 出典 |
 |---|---|
-| Technical Writing の原則 | Google「Technical Writing Courses」 |
-| 日本語向けの原則 | 文化審議会「公用文作成の考え方」 |
+| Technical Writing の原則 | [Google「Technical Writing Courses」](https://developers.google.com/tech-writing) |
+| 日本語向けの原則 | [文化審議会「公用文作成の考え方」](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf) |
 
 ## 導入方法
 
@@ -56,12 +56,3 @@ readable-japanese/
 │           └── technical-writing.md   # Technical Writing の原則：理由と例
 └── tests/                         # テスト用の文章
 ```
-
-## 出典
-
-原則は、つぎの資料を参考にしています。
-
-- Google「Technical Writing One」「Technical Writing Two」 https://developers.google.com/tech-writing （CC BY 4.0）
-- 文化審議会「公用文作成の考え方」（令和4年1月7日） https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf
-
-Technical Writing の原則は、英語の講座をもとに、日本語に合わせて書き直しています。
