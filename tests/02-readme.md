@@ -20,6 +20,8 @@
 
 ## 確かめること
 
+次のことを確かめる。
+
 - コマンド（`npm install`、`docker compose up -d`、`npm run db:migrate`、`npm run dev`）が1文字も変わっていない
 - `.env.example`、`.env`、`DATABASE_URL`、http://localhost:3000 が変わっていない
 - 前提条件「Node.js（バージョン20以上）」と「Docker Desktop」が残っている

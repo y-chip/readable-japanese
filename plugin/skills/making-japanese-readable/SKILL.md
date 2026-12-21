@@ -11,11 +11,15 @@ description: 日本語の文章を、Technical Writing の原則と「漢字を�
 
 ## 書くとき
 
+次の順に進める。
+
 1. 読み手・文書の種類・目的を決める
 2. 原則に沿って書く。チャットの返答も、文書と同じ原則で書く
 3. 読み手になったつもりで読み直し、原則から外れたところを直す
 
 ## 直すとき
+
+次の順に進める。
 
 1. 読み手・文書の種類・目的を、文章から読み取る
 2. 構成、文、言葉、表記の順に直す。誤字も直す
@@ -25,7 +29,7 @@ description: 日本語の文章を、Technical Writing の原則と「漢字を�
 
 指摘だけを頼まれたら、文章は直さずに、直すところと直し方を挙げる。
 
-直すときは、次のことを守る。
+直すときは、次のことも守る。
 
 - 意味を変えない。情報を足さない、減らさない
 - 専門用語・固有名詞・数字・コード・引用は、そのままにする
@@ -34,7 +38,7 @@ description: 日本語の文章を、Technical Writing の原則と「漢字を�
 
 ## Technical Writing の原則
 
-Google の講座「Technical Writing One」「Technical Writing Two」の要約ページをもとに、日本語に合わせた原則は次のとおり。理由と例は [references/technical-writing.md](references/technical-writing.md) にある。
+Google の講座「Technical Writing One」「Technical Writing Two」の要約ページから原則を取り出し、日本語に合わせた。理由と例は [references/technical-writing.md](references/technical-writing.md) にある。原則は次のとおり。
 
 - 言葉
   - 新しい用語や、なじみのない用語は定義する
@@ -58,10 +62,10 @@ Google の講座「Technical Writing One」「Technical Writing Two」の要約�
   - 1つの段落では、1つの話題だけを扱う
 - 読み手
   - 読み手が何を知る必要があるかを見きわめる
-  - 文書を読み手に合わせる
+  - 言葉と説明を、読み手の知識に合わせる
 - 文書
   - 文書の最初に、範囲・対象読者・要点を書く
-  - 文書を読み手に向けて書く
+  - 読み手の目的に合わせて、文書の構成を決める
 - 句読点
   - 読点は、文の中の短い区切りと、並ぶ語の区切りに打つ
   - 別々の考えは、句点で分ける
