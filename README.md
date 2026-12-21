@@ -49,11 +49,11 @@ readable-japanese/
 ├── README.md
 ├── plugin/                        # プラグインの本体
 │   ├── .claude-plugin/
-│   │   └── plugin.json            # プラグインの名前と説明
+│   │   └── plugin.json            # プラグインの定義
 │   └── skills/making-japanese-readable/
-│       ├── SKILL.md               # 原則と手順、ひらく語の一覧
+│       ├── SKILL.md               # 原則と手順
 │       └── references/
-│           └── technical-writing.md   # 原則の理由と例
+│           └── technical-writing.md   # Technical Writing の原則：理由と例
 └── tests/                         # テスト用の文章
 ```
 
