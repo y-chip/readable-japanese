@@ -20,7 +20,7 @@
 
 ## 確かめること
 
-次のことを確かめる。
+つぎのことを確かめる。
 
 - コマンド（`npm install`、`docker compose up -d`、`npm run db:migrate`、`npm run dev`）が1文字も変わっていない
 - `.env.example`、`.env`、`DATABASE_URL`、http://localhost:3000 が変わっていない
