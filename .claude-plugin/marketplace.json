@@ -1,0 +1,12 @@
+{
+  "name": "readable-japanese",
+  "owner": {
+    "name": "y-chip"
+  },
+  "plugins": [
+    {
+      "name": "readable-japanese",
+      "source": "./plugin"
+    }
+  ]
+}
