@@ -57,14 +57,6 @@ readable-japanese/
 └── tests/                         # テスト用の文章
 ```
 
-## 方針
-
-このリポジトリは、つぎの方針で作っています。
-
-- プロンプトは、`plugin/skills/making-japanese-readable/` の1か所にだけ置く
-- 原則は、テストや見直しで必要だとわかってから足す
-- textlint は使わない
-
 ## 出典
 
 原則は、つぎの資料を参考にしています。
