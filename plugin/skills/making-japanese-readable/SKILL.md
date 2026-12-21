@@ -38,7 +38,7 @@ description: 日本語の文章を、Technical Writing の原則と、「漢字�
 
 ## Technical Writing の原則
 
-Google の講座「Technical Writing One」「Technical Writing Two」の要約ページから原則を取り出し、日本語に合わせた。理由と例は [references/technical-writing.md](references/technical-writing.md) にある。原則は、つぎのとおり。
+Google の講座「Technical Writing One」「Technical Writing Two」の要約ページを中心に原則を取り出し、日本語に合わせた。理由と例は [references/technical-writing.md](references/technical-writing.md) にある。原則は、つぎのとおり。
 
 - 言葉
   - 新しい用語や、なじみのない用語は定義する
@@ -50,12 +50,13 @@ Google の講座「Technical Writing One」「Technical Writing Two」の要約�
   - あいまいな動詞より、具体的な動詞を選ぶ（「確認を行う」→「確認する」）
   - 「〜という〇〇があります」で始めず、主語と動詞で直接書く
 - 短い文
+  - 文書は短く書く。短い文書のほうが速く読める
   - 1文では、1つの考えだけを扱う
   - 長い文の一部は、リストにする
   - 不要な言葉を削る（「〜することができる」→「〜できる」）
 - リストと表
   - 順番が大事なら番号付きリスト、関係なければ箇条書きを使う
-  - リストの項目の形をそろえる
+  - リストの項目と、同じ階層の見出しは、形をそろえる
   - 番号付きリストの項目は、「〜を開く」のような動作の指示にする
 - 段落
   - 段落の要点を、最初の文で示す
