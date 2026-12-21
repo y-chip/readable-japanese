@@ -4,10 +4,10 @@
 
 つぎの原則に沿って、Claude が文章を書いたり直したりします。
 
-| 原則 | 参考にした資料 |
+| 原則 | 出典 |
 |---|---|
-| Technical Writing の原則 | Google Technical Writing Courses |
-| 日本語向けの原則 | 文化審議会 公用文作成の考え方 |
+| Technical Writing の原則 | Google「Technical Writing Courses」 |
+| 日本語向けの原則 | 文化審議会「公用文作成の考え方」 |
 
 ## プラグインを入れる
 
