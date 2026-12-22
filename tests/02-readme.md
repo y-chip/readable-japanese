@@ -22,12 +22,12 @@
 
 つぎのことを確かめる。
 
-- コマンド（`npm install`、`docker compose up -d`、`npm run db:migrate`、`npm run dev`）が1文字も変わっていない
-- `.env.example`、`.env`、`DATABASE_URL`、http://localhost:3000 が変わっていない
-- 前提条件「Node.js（バージョン20以上）」と「Docker Desktop」が残っている
-- 前提条件が、手順より前にある
-- 手順が番号付きリストになっている
-- 「リポジトリ」と「レポジトリ」が、どちらかにそろっている
-- M1/M2 Mac の注意と「Use Rosetta for x86_64/amd64 emulation」が残っている
-- 「事」「為」「下さい」「出来る」「頂く」「及び」「尚」「予め」「様」がひらかれている
-- 主な変更点が3〜5個ある
+- コマンド（`npm install`、`docker compose up -d`、`npm run db:migrate`、`npm run dev`）が1文字も変わっていない。
+- `.env.example`、`.env`、`DATABASE_URL`、http://localhost:3000 が変わっていない。
+- 前提条件「Node.js（バージョン20以上）」と「Docker Desktop」が残っている。
+- 前提条件が、手順より前にある。
+- 手順が番号付きリストになっている。
+- 「リポジトリ」と「レポジトリ」が、どちらかにそろっている。
+- M1/M2 Mac の注意と「Use Rosetta for x86_64/amd64 emulation」が残っている。
+- 「事」「為」「下さい」「出来る」「頂く」「及び」「尚」「予め」「様」がひらかれている。
+- 主な変更点が3〜5個ある。
