@@ -38,7 +38,7 @@ Technical Writing Courses の原則を柱にして、足りないところを日
 
 ## 原則
 
-Words から Punctuation までは、[Google「Summary of Technical Writing One pre-class」](https://developers.google.com/tech-writing/one/summary)にある原則を訳して、日本語に合わせた。
+Words から Punctuation までは、[Google「Summary of Technical Writing One pre-class」](https://developers.google.com/tech-writing/one/summary)の原則を、日本語に合わせた。
 
 それ以外の原則は、最後の「日本語向けの原則」にまとめた。
 
