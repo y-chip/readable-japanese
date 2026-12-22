@@ -38,9 +38,9 @@ Technical Writing Courses の原則を柱にして、足りないところを日
 
 ## 原則
 
-[Google「Technical Writing One」](https://developers.google.com/tech-writing/one)の[まとめのページ](https://developers.google.com/tech-writing/one/summary)にある原則を訳して、日本語に合わせた。理由と例は、各節の説明のページをもとにした。理由がページにない原則は、理由を「―」にした。
+Words から Punctuation までは、[Google「Summary of Technical Writing One pre-class」](https://developers.google.com/tech-writing/one/summary)にある原則を訳して、日本語に合わせた。
 
-まとめのページにない原則は、最後の「日本語向けの原則」の節にまとめた。出典の多くは、[文化審議会「公用文作成の考え方」](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf)だ。どの出典にもない原則は、「独自の原則」とした。
+それ以外の原則は、最後の「日本語向けの原則」にまとめた。
 
 ### Words（言葉）
 
