@@ -38,7 +38,9 @@ description: 日本語の文章を読みやすくする。日本語で文書や�
 
 ## Technical Writing の原則
 
-[Google「Technical Writing Courses」](https://developers.google.com/tech-writing)の「Technical Writing One」と「Technical Writing Two」の原則を取り出し、日本語に合わせた。理由と例は [references/technical-writing.md](references/technical-writing.md) にある。原則は、つぎの通り。
+[Google「Technical Writing Courses」](https://developers.google.com/tech-writing)の「Technical Writing One」と「Technical Writing Two」の原則を取り出し、日本語に合わせた。理由と例は [references/technical-writing.md](references/technical-writing.md) にある。
+
+原則は、つぎの通り。
 
 - 言葉
   - 新しい用語や、なじみのない用語は定義する。
@@ -85,7 +87,9 @@ description: 日本語の文章を読みやすくする。日本語で文書や�
 
 ## 日本語向けの原則
 
-[文化審議会「公用文作成の考え方」](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf)から、Technical Writing にない、日本語に特有の項目だけを取り入れた。原則は、つぎの通り。
+[文化審議会「公用文作成の考え方」](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf)から、Technical Writing にない、日本語に特有の項目だけを取り入れた。
+
+原則は、つぎの通り。
 
 ### 主語と述語を近づける
 
