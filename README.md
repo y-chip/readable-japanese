@@ -6,8 +6,8 @@
 
 | 原則 | 出典 |
 |---|---|
-| Technical Writing の原則 | [Google「Technical Writing Courses」](https://developers.google.com/tech-writing) |
-| 日本語向けの原則 | [文化審議会「公用文作成の考え方」](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf) |
+| Technical Writing の原則 | [Google「Technical Writing Courses」](https://developers.google.com/tech-writing)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)） |
+| 日本語向けの原則 | [文化審議会「公用文作成の考え方」](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf)と独自の検討 |
 
 ## 導入方法
 
@@ -51,8 +51,6 @@ readable-japanese/
 │   ├── .claude-plugin/
 │   │   └── plugin.json            # プラグインの定義
 │   └── skills/making-japanese-readable/
-│       ├── SKILL.md               # 原則と手順
-│       └── references/
-│           └── technical-writing.md   # Technical Writing の原則：理由と例
+│       └── SKILL.md               # 原則と手順
 └── tests/                         # テスト用の文章
 ```
