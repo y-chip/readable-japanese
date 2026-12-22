@@ -7,7 +7,7 @@
 | 原則 | 出典 |
 |---|---|
 | Technical Writing の原則 | [Google「Technical Writing Courses」](https://developers.google.com/tech-writing)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)） |
-| 日本語向けの原則 | [文化審議会「公用文作成の考え方」](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf)と独自の検討 |
+| 日本語向けの原則 | [文化審議会「公用文作成の考え方」](https://www.bunka.go.jp/seisaku/bunkashingikai/kokugo/hokoku/pdf/93731901_01.pdf)と独自の原則 |
 
 ## 導入方法
 
